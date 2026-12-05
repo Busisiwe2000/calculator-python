@@ -1,2 +1,2 @@
 # calculator-python
-A simple python Calculator
+A digital and Speed Calculator
